@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Spec-Driven Development compliance: Verify all behavior will be derived from written specifications
+- Human code abstinence: Confirm AI assistant will implement all code following specifications
+- Simplicity and beginner-friendliness: Ensure implementation follows clean architecture principles
+- In-memory storage compliance: Verify no external databases or files will be used
+- Console/CLI runtime compliance: Confirm no web frameworks, UI libraries, or cloud dependencies
+- Deterministic operations: Ensure each task will have a unique ID and all operations will be testable
+- No unnecessary abstractions: Verify implementation avoids over-engineering
 
 ## Project Structure
 

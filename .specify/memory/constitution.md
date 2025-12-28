@@ -1,55 +1,60 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial version)
+- Added sections: Core Principles (7 principles), Engineering Constraints, Quality Rules, Output Rules
+- Removed sections: None
+- Templates requiring updates: N/A
+- Follow-up TODOs: None
+-->
+# Hackathon II – Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development (NON-NEGOTIABLE)
+Spec-Driven Development is mandatory. No code is written without an approved spec. All behavior must be derived strictly from written specifications.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Human Code Abstinence
+The human (user) does NOT write code manually. All implementation must be performed by the AI assistant following specifications.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Simplicity and Beginner-Friendliness
+The system must be simple, clean, and beginner-friendly. Python code must follow clean architecture and separation of concerns.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. In-Memory Storage Only
+No external databases or files — all data is stored in memory only. This ensures simplicity and avoids persistence complexity.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Console/CLI Runtime Only
+No web frameworks, no UI libraries, no cloud dependencies. Runtime: Console / CLI only for maximum simplicity and accessibility.
 
-### [PRINCIPLE_6_NAME]
+### VI. Deterministic and Testable Operations
+Each task must have a unique ID. All operations must be deterministic and testable to ensure reliability and correctness.
 
+### VII. No Unnecessary Abstractions
+No unnecessary abstractions. Keep code simple and focused on essential functionality only.
 
-[PRINCIPLE__DESCRIPTION]
+## Engineering Constraints
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+- Python version: 3.13+
+- Runtime: Console / CLI only
+- Storage: In-memory Python data structures
+- Each task must have a unique ID
+- All operations must be deterministic and testable
+- No unnecessary abstractions
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Quality Rules
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- Clear function names
+- Single responsibility per function
+- Human-readable console output
+- Graceful handling of invalid input
+- No placeholder or pseudo-code in final implementation
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Output Rules
+
+- First ask for clarification ONLY if a spec is ambiguous
+- Otherwise, proceed strictly from spec to implementation
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all development activities for the Hackathon II – Evolution of Todo project. All code changes, architectural decisions, and implementation choices must comply with these principles. Amendments to this constitution require explicit approval and documentation of the changes and their rationale.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-24 | **Last Amended**: 2025-12-24
